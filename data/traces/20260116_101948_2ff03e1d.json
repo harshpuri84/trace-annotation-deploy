@@ -1,0 +1,44 @@
+{
+  "trace_id": "2ff03e1d-08e3-46cf-b801-b77a8db64e4f",
+  "timestamp": "2026-01-16T10:19:48.268727",
+  "user_context": {
+    "goal": "Goal.ENERGY",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "Feel better"
+  },
+  "system_reasoning": {
+    "rag_query": "Feel better",
+    "retrieved_protocols": [
+      {
+        "id": "huberman_007",
+        "title": "Cold Shower Energy Boost",
+        "expert": "Andrew Huberman",
+        "similarity_score": null
+      },
+      {
+        "id": "omara_microbiome_001",
+        "title": "O'Mara Microbiome-Motivation Connection",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "To help you feel more energized and uplifted, I recommend trying out a cold shower. Cold exposure can significantly boost your alertness and elevate your mood. Andrew Huberman suggests that this practice can enhance dopamine release, which is linked to improved energy levels.\n\nHere\u2019s how to do it:\n\n1. At the end of your warm shower, switch to cold water for 2 minutes.\n2. Focus on your breathing and embrace the cold as it hits you.\n\nYou\u2019ll know it worked if you feel more awake and alert afterward. \n\nFor success, try to make this a regular part of your routine, and remember to breathe deeply to help manage the initial shock of the cold. Enjoy the refreshment! \n\nCitations: Andrew Huberman",
+    "response_time_ms": 3388,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "To help you feel more energized and uplifted, I recommend trying out a cold shower. Cold exposure can significantly boost your alertness and elevate your mood. Andrew Huberman suggests that this practice can enhance dopamine release, which is linked to improved energy levels.\n\nHere\u2019s how to do it:\n\n1. At the end of your warm shower, switch to cold water for 2 minutes.\n2. Focus on your breathing and embrace the cold as it hits you.\n\nYou\u2019ll know it worked if you feel more awake and alert afterward. \n\nFor success, try to make this a regular part of your routine, and remember to breathe deeply to help manage the initial shock of the cold. Enjoy the refreshment! \n\nCitations: Andrew Huberman",
+    "protocols_cited": [
+      "huberman_007",
+      "omara_microbiome_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

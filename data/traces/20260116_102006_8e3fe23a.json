@@ -1,0 +1,51 @@
+{
+  "trace_id": "8e3fe23a-4a87-41fb-a494-4edd1f1aadc9",
+  "timestamp": "2026-01-16T10:20:06.193090",
+  "user_context": {
+    "goal": "Goal.STRENGTH",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "Give me a workout"
+  },
+  "system_reasoning": {
+    "rag_query": "Give me a workout",
+    "retrieved_protocols": [
+      {
+        "id": "galpin_004",
+        "title": "Bodyweight Strength Circuit",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      },
+      {
+        "id": "galpin_003",
+        "title": "Kettlebell Complex",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      },
+      {
+        "id": "galpin_005",
+        "title": "Farmer Carries",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "Let's focus on a bodyweight strength circuit that targets all major muscle groups. This workout is great for building functional strength and doesn't require any equipment. Dr. Andy Galpin recommends this comprehensive routine for strength development.\n\nHere's your workout:\n\n1. Warm up with 2 minutes of jumping jacks and dynamic stretching.\n2. Perform 15 push-ups.\n3. Do 20 air squats.\n4. Hold a plank for 45 seconds.\n5. Complete 10 burpees.\n6. Perform 15 lunges on each leg.\n7. Do 15 tricep dips.\n8. Rest for 90 seconds.\n9. Repeat the circuit for a total of 3 rounds.\n\nYou should aim to complete this workout in about 25 minutes. \n\nYou'll know you've succeeded when you feel more energized, and you can track your progress by seeing how quickly you complete the rounds or how many reps you can perform over time.\n\nFor success, remember to maintain proper form and stay hydrated!",
+    "response_time_ms": 3977,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "Let's focus on a bodyweight strength circuit that targets all major muscle groups. This workout is great for building functional strength and doesn't require any equipment. Dr. Andy Galpin recommends this comprehensive routine for strength development.\n\nHere's your workout:\n\n1. Warm up with 2 minutes of jumping jacks and dynamic stretching.\n2. Perform 15 push-ups.\n3. Do 20 air squats.\n4. Hold a plank for 45 seconds.\n5. Complete 10 burpees.\n6. Perform 15 lunges on each leg.\n7. Do 15 tricep dips.\n8. Rest for 90 seconds.\n9. Repeat the circuit for a total of 3 rounds.\n\nYou should aim to complete this workout in about 25 minutes. \n\nYou'll know you've succeeded when you feel more energized, and you can track your progress by seeing how quickly you complete the rounds or how many reps you can perform over time.\n\nFor success, remember to maintain proper form and stay hydrated!",
+    "protocols_cited": [
+      "galpin_004",
+      "galpin_003",
+      "galpin_005"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

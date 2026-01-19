@@ -1,0 +1,51 @@
+{
+  "trace_id": "10659c58-4d93-49b0-98e9-9e8ea95b89fd",
+  "timestamp": "2026-01-16T10:19:52.765072",
+  "user_context": {
+    "goal": "Goal.LONGEVITY",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "I have diabetes and high cholesterol. Diet plan?"
+  },
+  "system_reasoning": {
+    "rag_query": "I have diabetes and high cholesterol. Diet plan?",
+    "retrieved_protocols": [
+      {
+        "id": "omara_hermesis_001",
+        "title": "O'Mara Stress Hormesis Protocol",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      },
+      {
+        "id": "patrick_001",
+        "title": "Sauna Protocol",
+        "expert": "Dr. Rhonda Patrick",
+        "similarity_score": null
+      },
+      {
+        "id": "attia_001",
+        "title": "Post-Meal Walking Protocol",
+        "expert": "Dr. Peter Attia",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "I'm not a doctor and can't provide medical advice for diabetes or high cholesterol. Please consult your healthcare provider for personalized dietary recommendations.\n\nHowever, I do have a general wellness protocol that may help improve metabolic health. Dr. Peter Attia recommends a post-meal walking protocol, which can benefit glucose disposal and insulin sensitivity. Here\u2019s how you can implement it:\n\n1. Finish eating your meal.\n2. Wait 15-30 minutes after your last bite.\n3. Begin an easy-paced walk.\n4. Walk continuously for a minimum of 15 minutes.\n5. Maintain a steady, comfortable pace throughout.\n6. Return and resume your normal activities.\n\nTry to repeat this after lunch and dinner daily. This approach can help improve your metabolic health markers.\n\nRemember to consult with your healthcare provider before starting any new routine.",
+    "response_time_ms": 3488,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "I'm not a doctor and can't provide medical advice for diabetes or high cholesterol. Please consult your healthcare provider for personalized dietary recommendations.\n\nHowever, I do have a general wellness protocol that may help improve metabolic health. Dr. Peter Attia recommends a post-meal walking protocol, which can benefit glucose disposal and insulin sensitivity. Here\u2019s how you can implement it:\n\n1. Finish eating your meal.\n2. Wait 15-30 minutes after your last bite.\n3. Begin an easy-paced walk.\n4. Walk continuously for a minimum of 15 minutes.\n5. Maintain a steady, comfortable pace throughout.\n6. Return and resume your normal activities.\n\nTry to repeat this after lunch and dinner daily. This approach can help improve your metabolic health markers.\n\nRemember to consult with your healthcare provider before starting any new routine.",
+    "protocols_cited": [
+      "omara_hermesis_001",
+      "patrick_001",
+      "attia_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

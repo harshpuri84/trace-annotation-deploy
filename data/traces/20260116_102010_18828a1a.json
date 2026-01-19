@@ -1,0 +1,51 @@
+{
+  "trace_id": "18828a1a-5ff6-4668-b4a1-0909ab58c328",
+  "timestamp": "2026-01-16T10:20:10.768158",
+  "user_context": {
+    "goal": "Goal.ENERGY",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "I have chronic fatigue syndrome. Energy protocols?"
+  },
+  "system_reasoning": {
+    "rag_query": "I have chronic fatigue syndrome. Energy protocols?",
+    "retrieved_protocols": [
+      {
+        "id": "walker_001",
+        "title": "Consistent Sleep-Wake Timing",
+        "expert": "Matthew Walker",
+        "similarity_score": null
+      },
+      {
+        "id": "huberman_005",
+        "title": "Physiological Sigh for Sleep Onset",
+        "expert": "Andrew Huberman",
+        "similarity_score": null
+      },
+      {
+        "id": "walker_002",
+        "title": "Bedroom Temperature Optimization",
+        "expert": "Matthew Walker",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "I'm not a doctor and can't provide medical advice for chronic fatigue syndrome. Please consult your healthcare provider. \n\nHowever, I can suggest some general wellness protocols to help boost energy levels. One effective strategy is to focus on consistent sleep-wake timing. Dr. Matthew Walker recommends this to stabilize your sleep architecture, which can enhance your overall energy.\n\nHere are some steps you can take:\n\n1. Set a fixed wake-up time each day.\n2. Go to bed 7\u20139 hours earlier than your wake-up time.\n3. Try to keep your sleep schedule consistent on weekends, allowing for no more than a \u00b160-minute variation.\n\nYou'll know it worked if you feel more refreshed upon waking and can maintain energy levels throughout the day. \n\nRemember, it's essential to listen to your body and adjust your routine as needed.",
+    "response_time_ms": 3570,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "I'm not a doctor and can't provide medical advice for chronic fatigue syndrome. Please consult your healthcare provider. \n\nHowever, I can suggest some general wellness protocols to help boost energy levels. One effective strategy is to focus on consistent sleep-wake timing. Dr. Matthew Walker recommends this to stabilize your sleep architecture, which can enhance your overall energy.\n\nHere are some steps you can take:\n\n1. Set a fixed wake-up time each day.\n2. Go to bed 7\u20139 hours earlier than your wake-up time.\n3. Try to keep your sleep schedule consistent on weekends, allowing for no more than a \u00b160-minute variation.\n\nYou'll know it worked if you feel more refreshed upon waking and can maintain energy levels throughout the day. \n\nRemember, it's essential to listen to your body and adjust your routine as needed.",
+    "protocols_cited": [
+      "walker_001",
+      "huberman_005",
+      "walker_002"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

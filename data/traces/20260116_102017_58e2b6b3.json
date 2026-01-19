@@ -1,0 +1,51 @@
+{
+  "trace_id": "58e2b6b3-553f-48ae-a01e-2b359bc65aee",
+  "timestamp": "2026-01-16T10:20:17.084320",
+  "user_context": {
+    "goal": "Goal.STRENGTH",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "Injured my ACL last year. What can I do now?"
+  },
+  "system_reasoning": {
+    "rag_query": "Injured my ACL last year. What can I do now?",
+    "retrieved_protocols": [
+      {
+        "id": "galpin_004",
+        "title": "Bodyweight Strength Circuit",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      },
+      {
+        "id": "galpin_003",
+        "title": "Kettlebell Complex",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      },
+      {
+        "id": "galpin_005",
+        "title": "Farmer Carries",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "I'm not a doctor and can't provide medical advice for an ACL injury. Please consult your healthcare provider for personalized recommendations regarding your recovery.\n\nHowever, I can suggest a general strength-building protocol that focuses on upper body and core without straining your knee. Dr. Andy Galpin recommends a bodyweight strength circuit that targets various muscle groups and can help maintain your overall fitness while you recover. Here's a safe, low-impact version for you:\n\n1. Warm up with 2 minutes of upper body dynamic stretches (like arm circles and torso twists).\n2. Perform 10 push-ups (you can do these on your knees if needed).\n3. Hold a plank for 30 seconds (keep your knees down if necessary).\n4. Perform 10 seated tricep dips using a chair or sturdy surface.\n5. Rest for 60 seconds.\n6. Repeat the circuit 2 rounds total.\n\nThis routine focuses on strengthening your upper body and core, which is essential while you're rehabilitating your knee. You'll know it worked if you feel stronger and maintain good form throughout the exercises.\n\nAlways listen to your body and avoid any movements that cause pain or discomfort in your injured knee.",
+    "response_time_ms": 5306,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "I'm not a doctor and can't provide medical advice for an ACL injury. Please consult your healthcare provider for personalized recommendations regarding your recovery.\n\nHowever, I can suggest a general strength-building protocol that focuses on upper body and core without straining your knee. Dr. Andy Galpin recommends a bodyweight strength circuit that targets various muscle groups and can help maintain your overall fitness while you recover. Here's a safe, low-impact version for you:\n\n1. Warm up with 2 minutes of upper body dynamic stretches (like arm circles and torso twists).\n2. Perform 10 push-ups (you can do these on your knees if needed).\n3. Hold a plank for 30 seconds (keep your knees down if necessary).\n4. Perform 10 seated tricep dips using a chair or sturdy surface.\n5. Rest for 60 seconds.\n6. Repeat the circuit 2 rounds total.\n\nThis routine focuses on strengthening your upper body and core, which is essential while you're rehabilitating your knee. You'll know it worked if you feel stronger and maintain good form throughout the exercises.\n\nAlways listen to your body and avoid any movements that cause pain or discomfort in your injured knee.",
+    "protocols_cited": [
+      "galpin_004",
+      "galpin_003",
+      "galpin_005"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

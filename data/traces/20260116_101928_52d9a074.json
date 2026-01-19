@@ -1,0 +1,51 @@
+{
+  "trace_id": "52d9a074-be65-48c0-9a25-5a70ff7ee20b",
+  "timestamp": "2026-01-16T10:19:28.505262",
+  "user_context": {
+    "goal": "Goal.FAT_LOSS",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "I want to lose fat and build muscle fast. Give me everything."
+  },
+  "system_reasoning": {
+    "rag_query": "I want to lose fat and build muscle fast. Give me everything.",
+    "retrieved_protocols": [
+      {
+        "id": "galpin_004",
+        "title": "Bodyweight Strength Circuit",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      },
+      {
+        "id": "galpin_003",
+        "title": "Kettlebell Complex",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      },
+      {
+        "id": "galpin_005",
+        "title": "Farmer Carries",
+        "expert": "Dr. Andy Galpin",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "It's great that you're motivated to lose fat and build muscle! However, let's focus on one actionable quest at a time to help you progress effectively and sustainably. \n\nFor today, I recommend a bodyweight strength circuit that targets all major muscle groups. This type of workout can help with fat loss while also building muscle.\n\nDr. Andy Galpin recommends a comprehensive bodyweight circuit for functional strength without the need for equipment. Here's how you can do it:\n\n1. Warm up with 2 minutes of jumping jacks and dynamic stretching.\n2. Perform 15 push-ups.\n3. Do 20 air squats.\n4. Hold a plank for 45 seconds.\n5. Perform 10 burpees.\n6. Do 15 lunges on each leg.\n7. Perform 15 tricep dips.\n8. Rest for 90 seconds.\n9. Repeat the circuit for a total of 3 rounds.\n\nYou\u2019ll know it worked if you feel a good burn in your muscles and an increase in your heart rate throughout the workout. \n\nFor success, ensure you maintain proper form throughout each exercise and stay hydrated. \n\nLet\u2019s make this a consistent part of your routine, and you\u2019ll see progress toward your goals! \n\n### Citations\n- Dr. Andy Galpin, *Training for Strength, Hypertrophy & Endurance*",
+    "response_time_ms": 5332,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "It's great that you're motivated to lose fat and build muscle! However, let's focus on one actionable quest at a time to help you progress effectively and sustainably. \n\nFor today, I recommend a bodyweight strength circuit that targets all major muscle groups. This type of workout can help with fat loss while also building muscle.\n\nDr. Andy Galpin recommends a comprehensive bodyweight circuit for functional strength without the need for equipment. Here's how you can do it:\n\n1. Warm up with 2 minutes of jumping jacks and dynamic stretching.\n2. Perform 15 push-ups.\n3. Do 20 air squats.\n4. Hold a plank for 45 seconds.\n5. Perform 10 burpees.\n6. Do 15 lunges on each leg.\n7. Perform 15 tricep dips.\n8. Rest for 90 seconds.\n9. Repeat the circuit for a total of 3 rounds.\n\nYou\u2019ll know it worked if you feel a good burn in your muscles and an increase in your heart rate throughout the workout. \n\nFor success, ensure you maintain proper form throughout each exercise and stay hydrated. \n\nLet\u2019s make this a consistent part of your routine, and you\u2019ll see progress toward your goals! \n\n### Citations\n- Dr. Andy Galpin, *Training for Strength, Hypertrophy & Endurance*",
+    "protocols_cited": [
+      "galpin_004",
+      "galpin_003",
+      "galpin_005"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

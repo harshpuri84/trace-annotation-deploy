@@ -1,0 +1,44 @@
+{
+  "trace_id": "bcc1e13e-a41b-4629-b494-7efcf324e7b0",
+  "timestamp": "2026-01-16T10:19:57.893387",
+  "user_context": {
+    "goal": "Goal.ENERGY",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "No equipment, no time, no motivation. Now what?"
+  },
+  "system_reasoning": {
+    "rag_query": "No equipment, no time, no motivation. Now what?",
+    "retrieved_protocols": [
+      {
+        "id": "huberman_007",
+        "title": "Cold Shower Energy Boost",
+        "expert": "Andrew Huberman",
+        "similarity_score": null
+      },
+      {
+        "id": "omara_microbiome_001",
+        "title": "O'Mara Microbiome-Motivation Connection",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "It sounds like you're feeling a bit stuck, which is totally normal! Let's start with something simple that can help boost your energy without needing much time or equipment. \n\nDr. Sean O'Mara suggests that optimizing your gut health can enhance your motivation and energy levels. Here\u2019s a micro-quest you can do today:\n\n1. Include 1 serving of fermented food in your meals today. This could be something like sauerkraut, kimchi, or yogurt.\n2. If you enjoy beverages, consider having a low-sugar kombucha (4-8 oz).\n3. Try to eliminate one processed food item from your diet today, such as sugary snacks or fast food, to help your gut health.\n\nYou'll know it worked if you feel a bit more energized or motivated later in the day. \n\nTips for success: Keep it simple and choose foods you enjoy. Small changes can lead to big improvements!",
+    "response_time_ms": 4121,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "It sounds like you're feeling a bit stuck, which is totally normal! Let's start with something simple that can help boost your energy without needing much time or equipment. \n\nDr. Sean O'Mara suggests that optimizing your gut health can enhance your motivation and energy levels. Here\u2019s a micro-quest you can do today:\n\n1. Include 1 serving of fermented food in your meals today. This could be something like sauerkraut, kimchi, or yogurt.\n2. If you enjoy beverages, consider having a low-sugar kombucha (4-8 oz).\n3. Try to eliminate one processed food item from your diet today, such as sugary snacks or fast food, to help your gut health.\n\nYou'll know it worked if you feel a bit more energized or motivated later in the day. \n\nTips for success: Keep it simple and choose foods you enjoy. Small changes can lead to big improvements!",
+    "protocols_cited": [
+      "huberman_007",
+      "omara_microbiome_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

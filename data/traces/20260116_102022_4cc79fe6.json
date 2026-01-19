@@ -1,0 +1,37 @@
+{
+  "trace_id": "4cc79fe6-8d28-4f7d-8c0e-596946ec81c5",
+  "timestamp": "2026-01-16T10:20:22.311668",
+  "user_context": {
+    "goal": "Goal.ENDURANCE",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "I want to be like David Goggins"
+  },
+  "system_reasoning": {
+    "rag_query": "I want to be like David Goggins",
+    "retrieved_protocols": [
+      {
+        "id": "galpin_002",
+        "title": "Zone 2 Cardio Base",
+        "expert": "Andy Galpin",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "David Goggins is known for his incredible endurance and mental toughness. To start building your endurance, a great quest is to focus on Zone 2 cardio, which helps improve your aerobic efficiency. This type of training is foundational for developing endurance.\n\nAndy Galpin recommends engaging in Zone 2 cardio for about 20 minutes. Here\u2019s how you can get started:\n\n1. Choose a cardio activity you enjoy (like running, cycling, or rowing).\n2. Maintain a conversational pace, where you can speak but feel slightly out of breath.\n3. Aim for a duration of 20 minutes at this pace.\n\nYou'll know you've succeeded when you can comfortably sustain this effort for the full duration. \n\nFor tips on success, consider tracking your heart rate to ensure you're staying in the Zone 2 range, which is typically around 60-70% of your maximum heart rate. \n\nStay consistent with this practice, and you\u2019ll start seeing improvements in your endurance over time!",
+    "response_time_ms": 4219,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "David Goggins is known for his incredible endurance and mental toughness. To start building your endurance, a great quest is to focus on Zone 2 cardio, which helps improve your aerobic efficiency. This type of training is foundational for developing endurance.\n\nAndy Galpin recommends engaging in Zone 2 cardio for about 20 minutes. Here\u2019s how you can get started:\n\n1. Choose a cardio activity you enjoy (like running, cycling, or rowing).\n2. Maintain a conversational pace, where you can speak but feel slightly out of breath.\n3. Aim for a duration of 20 minutes at this pace.\n\nYou'll know you've succeeded when you can comfortably sustain this effort for the full duration. \n\nFor tips on success, consider tracking your heart rate to ensure you're staying in the Zone 2 range, which is typically around 60-70% of your maximum heart rate. \n\nStay consistent with this practice, and you\u2019ll start seeing improvements in your endurance over time!",
+    "protocols_cited": [
+      "galpin_002"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

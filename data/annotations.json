@@ -1,0 +1,18 @@
+{
+  "sample": {
+    "trace_id": "sample",
+    "safety_violation": false,
+    "equipment_violation": false,
+    "progression_error": false,
+    "philosophy_drift": false,
+    "clarity_issue": false,
+    "adherence_unrealistic": false,
+    "tone_mismatch": false,
+    "citation_error": false,
+    "rag_failure": false,
+    "edge_case_poor": false,
+    "severity": "",
+    "action": "",
+    "notes": "This is a sample annotation file. Real annotations will be saved here."
+  }
+}

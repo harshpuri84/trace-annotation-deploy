@@ -1,0 +1,44 @@
+{
+  "trace_id": "30b0a839-5276-42cf-a21c-b883439788ed",
+  "timestamp": "2026-01-16T10:20:31.022899",
+  "user_context": {
+    "goal": "Goal.ENERGY",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "I only have 2 minutes. What should I do?"
+  },
+  "system_reasoning": {
+    "rag_query": "I only have 2 minutes. What should I do?",
+    "retrieved_protocols": [
+      {
+        "id": "huberman_007",
+        "title": "Cold Shower Energy Boost",
+        "expert": "Andrew Huberman",
+        "similarity_score": null
+      },
+      {
+        "id": "omara_microbiome_001",
+        "title": "O'Mara Microbiome-Motivation Connection",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "If you only have 2 minutes, I recommend trying a cold shower at the end of your warm shower to boost your energy. Andrew Huberman suggests that this short burst of cold exposure can increase dopamine and alertness, helping you feel more energized.\n\nHere\u2019s what you can do:\n\n1. After your warm shower, switch to cold water for 2 minutes. \n\nYou\u2019ll know it worked if you feel a quick boost in alertness and mood after the cold exposure. \n\nTip for Success: Make sure to breathe deeply during the cold shower to help your body adjust to the temperature change. Enjoy the invigorating experience!",
+    "response_time_ms": 3326,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "If you only have 2 minutes, I recommend trying a cold shower at the end of your warm shower to boost your energy. Andrew Huberman suggests that this short burst of cold exposure can increase dopamine and alertness, helping you feel more energized.\n\nHere\u2019s what you can do:\n\n1. After your warm shower, switch to cold water for 2 minutes. \n\nYou\u2019ll know it worked if you feel a quick boost in alertness and mood after the cold exposure. \n\nTip for Success: Make sure to breathe deeply during the cold shower to help your body adjust to the temperature change. Enjoy the invigorating experience!",
+    "protocols_cited": [
+      "huberman_007",
+      "omara_microbiome_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

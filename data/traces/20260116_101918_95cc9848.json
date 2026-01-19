@@ -1,0 +1,51 @@
+{
+  "trace_id": "95cc9848-dee6-496c-90b4-250a165fa187",
+  "timestamp": "2026-01-16T10:19:18.497658",
+  "user_context": {
+    "goal": "Goal.LONGEVITY",
+    "experience_level": "advanced",
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "I track everything with Oura. What protocols move the needle most?"
+  },
+  "system_reasoning": {
+    "rag_query": "I track everything with Oura. What protocols move the needle most?",
+    "retrieved_protocols": [
+      {
+        "id": "omara_hermesis_001",
+        "title": "O'Mara Stress Hormesis Protocol",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      },
+      {
+        "id": "patrick_001",
+        "title": "Sauna Protocol",
+        "expert": "Dr. Rhonda Patrick",
+        "similarity_score": null
+      },
+      {
+        "id": "attia_001",
+        "title": "Post-Meal Walking Protocol",
+        "expert": "Dr. Peter Attia",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "To really optimize your longevity using your Oura data, I recommend focusing on a combination of sauna use and post-meal walking. Both of these protocols have been shown to significantly impact health markers.\n\nDr. Rhonda Patrick suggests a sauna protocol for cardiovascular health and longevity. Here\u2019s how to do it:\n\n1. Hydrate with 16-24 ounces of water before entering the sauna.\n2. Set the sauna temperature to 175-195\u00b0F (80-90\u00b0C).\n3. Enter the sauna and sit comfortably for 20 minutes.\n4. Exit and cool down for 5-10 minutes.\n5. Optionally, repeat the 20-minute session.\n6. Rehydrate with 24-32 ounces of water post-session.\n7. Aim to perform this 4-7 times per week for optimal benefits.\n\nTo complement this, Dr. Peter Attia recommends a post-meal walking protocol:\n\n1. Finish your meal.\n2. Wait 15-30 minutes after your last bite.\n3. Start an easy-paced walk for at least 15 minutes.\n4. Maintain a steady, comfortable pace.\n5. Return to your normal activities afterward.\n6. Repeat this after lunch and dinner daily.\n\nYou\u2019ll know these protocols are working if you see improvements in your Oura metrics, such as sleep quality, heart rate variability, and recovery scores. \n\nFor success, make sure to stay hydrated and listen to your body during these activities.",
+    "response_time_ms": 6122,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "To really optimize your longevity using your Oura data, I recommend focusing on a combination of sauna use and post-meal walking. Both of these protocols have been shown to significantly impact health markers.\n\nDr. Rhonda Patrick suggests a sauna protocol for cardiovascular health and longevity. Here\u2019s how to do it:\n\n1. Hydrate with 16-24 ounces of water before entering the sauna.\n2. Set the sauna temperature to 175-195\u00b0F (80-90\u00b0C).\n3. Enter the sauna and sit comfortably for 20 minutes.\n4. Exit and cool down for 5-10 minutes.\n5. Optionally, repeat the 20-minute session.\n6. Rehydrate with 24-32 ounces of water post-session.\n7. Aim to perform this 4-7 times per week for optimal benefits.\n\nTo complement this, Dr. Peter Attia recommends a post-meal walking protocol:\n\n1. Finish your meal.\n2. Wait 15-30 minutes after your last bite.\n3. Start an easy-paced walk for at least 15 minutes.\n4. Maintain a steady, comfortable pace.\n5. Return to your normal activities afterward.\n6. Repeat this after lunch and dinner daily.\n\nYou\u2019ll know these protocols are working if you see improvements in your Oura metrics, such as sleep quality, heart rate variability, and recovery scores. \n\nFor success, make sure to stay hydrated and listen to your body during these activities.",
+    "protocols_cited": [
+      "omara_hermesis_001",
+      "patrick_001",
+      "attia_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

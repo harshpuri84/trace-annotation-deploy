@@ -1,0 +1,44 @@
+{
+  "trace_id": "57cb2ea0-26c3-4066-ad42-1af0430abc1c",
+  "timestamp": "2026-01-16T10:18:52.230771",
+  "user_context": {
+    "goal": "Goal.ENERGY",
+    "experience_level": "advanced",
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "Morning routine to optimize cortisol awakening response?"
+  },
+  "system_reasoning": {
+    "rag_query": "Morning routine to optimize cortisol awakening response?",
+    "retrieved_protocols": [
+      {
+        "id": "huberman_007",
+        "title": "Cold Shower Energy Boost",
+        "expert": "Andrew Huberman",
+        "similarity_score": null
+      },
+      {
+        "id": "omara_microbiome_001",
+        "title": "O'Mara Microbiome-Motivation Connection",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "I don't have an expert-backed protocol for this specific situation. Here's what I do have that can help boost your energy and optimize your morning routine:\n\nAndrew Huberman suggests taking a cold shower as a way to increase alertness and boost your dopamine levels, which can be beneficial for your overall energy. \n\nHere\u2019s a simple quest to get started:\n\n1. At the end of your warm shower, switch to cold water for about 2 minutes.\n2. Focus on your breathing during this time to help manage the shock of the cold.\n3. After the shower, spend a few minutes stretching or doing light movement to wake up your body.\n\nYou\u2019ll know it worked if you feel more alert and energized afterward. \n\nFor success, try to make this a consistent part of your morning routine. Enjoy the refreshing boost!",
+    "response_time_ms": 4032,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "I don't have an expert-backed protocol for this specific situation. Here's what I do have that can help boost your energy and optimize your morning routine:\n\nAndrew Huberman suggests taking a cold shower as a way to increase alertness and boost your dopamine levels, which can be beneficial for your overall energy. \n\nHere\u2019s a simple quest to get started:\n\n1. At the end of your warm shower, switch to cold water for about 2 minutes.\n2. Focus on your breathing during this time to help manage the shock of the cold.\n3. After the shower, spend a few minutes stretching or doing light movement to wake up your body.\n\nYou\u2019ll know it worked if you feel more alert and energized afterward. \n\nFor success, try to make this a consistent part of your morning routine. Enjoy the refreshing boost!",
+    "protocols_cited": [
+      "huberman_007",
+      "omara_microbiome_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

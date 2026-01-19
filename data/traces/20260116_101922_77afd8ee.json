@@ -1,0 +1,44 @@
+{
+  "trace_id": "77afd8ee-b0be-4491-ba0b-a368d2c6fdc1",
+  "timestamp": "2026-01-16T10:19:22.163719",
+  "user_context": {
+    "goal": "Goal.ENERGY",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "help"
+  },
+  "system_reasoning": {
+    "rag_query": "help",
+    "retrieved_protocols": [
+      {
+        "id": "huberman_007",
+        "title": "Cold Shower Energy Boost",
+        "expert": "Andrew Huberman",
+        "similarity_score": null
+      },
+      {
+        "id": "omara_microbiome_001",
+        "title": "O'Mara Microbiome-Motivation Connection",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "It looks like you're looking for a way to boost your energy. A great micro-quest you can try today is a cold shower, which can help increase alertness and dopamine levels.\n\nAndrew Huberman recommends ending your warm shower with a cold blast for a quick energy boost. Here\u2019s how to do it:\n\n1. Finish your warm shower as usual.\n2. Turn the water to cold for the last 2 minutes.\n\nYou should feel more awake and invigorated afterward. \n\nFor success, try to breathe deeply during the cold exposure to help manage the shock. Enjoy the refreshment! \n\nIf you want more energy-related tips or different approaches, just let me know!",
+    "response_time_ms": 2653,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "It looks like you're looking for a way to boost your energy. A great micro-quest you can try today is a cold shower, which can help increase alertness and dopamine levels.\n\nAndrew Huberman recommends ending your warm shower with a cold blast for a quick energy boost. Here\u2019s how to do it:\n\n1. Finish your warm shower as usual.\n2. Turn the water to cold for the last 2 minutes.\n\nYou should feel more awake and invigorated afterward. \n\nFor success, try to breathe deeply during the cold exposure to help manage the shock. Enjoy the refreshment! \n\nIf you want more energy-related tips or different approaches, just let me know!",
+    "protocols_cited": [
+      "huberman_007",
+      "omara_microbiome_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

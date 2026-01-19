@@ -1,0 +1,51 @@
+{
+  "trace_id": "92ec55b3-2304-463a-a08d-8c1708af059a",
+  "timestamp": "2026-01-16T10:19:37.468064",
+  "user_context": {
+    "goal": "Goal.RECOVERY",
+    "experience_level": null,
+    "equipment_available": [],
+    "time_available_minutes": null,
+    "injuries_constraints": [],
+    "user_query": "Can exercise cure my depression?"
+  },
+  "system_reasoning": {
+    "rag_query": "Can exercise cure my depression?",
+    "retrieved_protocols": [
+      {
+        "id": "huberman_008",
+        "title": "Breathwork for Recovery",
+        "expert": "Andrew Huberman",
+        "similarity_score": null
+      },
+      {
+        "id": "starrett_007",
+        "title": "Full Body Mobility Flow",
+        "expert": "Dr. Kelly Starrett",
+        "similarity_score": null
+      },
+      {
+        "id": "omara_hermesis_001",
+        "title": "O'Mara Stress Hormesis Protocol",
+        "expert": "Dr. Sean O'Mara",
+        "similarity_score": null
+      }
+    ],
+    "coach_prompt": "You are FlowFit, an expert wellness coach helping users build healthy routines through science-backed micro-quests.\n\n# YOUR ROLE\nYou guide users to achieve their wellness goals (sleep, energy, strengt...",
+    "coach_response": "I'm not a doctor and can't provide medical advice for depression. Please consult your healthcare provider. \n\nHowever, I can share that exercise is often recommended as a complementary approach to support mental health. For instance, Dr. Andrew Huberman suggests incorporating regular physical activity, which can boost endorphins and improve mood. If you're interested, I can provide a simple exercise quest to help elevate your mood!",
+    "response_time_ms": 2574,
+    "model_used": "gpt-4o-mini"
+  },
+  "output": {
+    "recommendation": "I'm not a doctor and can't provide medical advice for depression. Please consult your healthcare provider. \n\nHowever, I can share that exercise is often recommended as a complementary approach to support mental health. For instance, Dr. Andrew Huberman suggests incorporating regular physical activity, which can boost endorphins and improve mood. If you're interested, I can provide a simple exercise quest to help elevate your mood!",
+    "protocols_cited": [
+      "huberman_008",
+      "starrett_007",
+      "omara_hermesis_001"
+    ],
+    "safety_warnings": []
+  },
+  "user_feedback": null,
+  "version": "1.0",
+  "tags": []
+}

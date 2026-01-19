@@ -1,0 +1,35 @@
+Trace Annotation System - Deployment Package
+=============================================
+
+Generated: Mon Jan 19 18:59:06 CET 2026
+Dataset: 20 traces (reduced from 57)
+Backend: FastAPI + uvicorn
+
+Directory Structure:
+--------------------
+backend/           - Backend Python files
+data/traces/       - Sample trace files (20 traces)
+data/annotations.json - Annotation storage
+docs/              - Documentation
+requirements.txt   - Python dependencies
+start.sh          - Start backend server
+install.sh        - Install dependencies
+README.md         - Deployment guide
+
+Deployment Size:
+----------------
+164K
+
+Files:
+------
+Total files: 33
+Trace files: 20
+Backend files: 4
+Documentation: 3
+
+Quick Start:
+------------
+1. cd trace-annotation-deploy
+2. ./install.sh
+3. ./start.sh
+4. Open http://localhost:8000/docs
